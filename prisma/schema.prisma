@@ -1,0 +1,61 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum PageStatus {
+  READY
+  DELETED
+}
+
+enum PageSource {
+  MANUAL
+  LOCAL_AI
+}
+
+enum Difficulty {
+  PAUD
+  ADVANCED
+}
+
+model ColoringPage {
+  id              String      @id
+  source          PageSource  @default(MANUAL)
+  status          PageStatus  @default(READY)
+
+  title           String
+  description     String
+  hashtags        String[]
+  keywords        String[]
+
+  theme           String?
+  difficulty      Difficulty?
+  prompt          String?
+  negativePrompt  String?
+
+  imageOriginalKey String
+  imageThumbKey    String
+  imageA4Key       String?
+
+  imageOriginalUrl String
+  imageThumbUrl    String
+  imageA4Url       String?
+
+  width           Int
+  height          Int
+
+  pinterestPinUrl String?
+  pinnedAt        DateTime?
+
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([createdAt])
+  @@index([status])
+  @@index([source])
+}
+

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600">
+  <rect x="0" y="0" width="900" height="1600" fill="#fff"/>
+  <rect x="70" y="70" width="760" height="1460" rx="40" fill="none" stroke="#000" stroke-width="12"/>
+
+  <!-- Simple rocket (PAUD-friendly) -->
+  <path d="M450 320
+           C520 380 560 520 560 700
+           C560 880 520 1020 450 1080
+           C380 1020 340 880 340 700
+           C340 520 380 380 450 320Z"
+        fill="none" stroke="#000" stroke-width="16" stroke-linejoin="round"/>
+  <circle cx="450" cy="640" r="70" fill="none" stroke="#000" stroke-width="16"/>
+  <path d="M340 900 L250 1000 L340 1000" fill="none" stroke="#000" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M560 900 L650 1000 L560 1000" fill="none" stroke="#000" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M450 1080 C420 1130 410 1185 410 1240
+           C410 1320 430 1390 450 1450
+           C470 1390 490 1320 490 1240
+           C490 1185 480 1130 450 1080Z"
+        fill="none" stroke="#000" stroke-width="14" stroke-linejoin="round"/>
+
+  <!-- Stars -->
+  <path d="M170 420 L190 460 L235 468 L200 498 L208 542 L170 520 L132 542 L140 498 L105 468 L150 460Z"
+        fill="none" stroke="#000" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M720 520 L735 550 L770 556 L745 578 L752 612 L720 596 L688 612 L695 578 L670 556 L705 550Z"
+        fill="none" stroke="#000" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M210 1180 L224 1208 L255 1214 L232 1234 L238 1264 L210 1250 L182 1264 L188 1234 L165 1214 L196 1208Z"
+        fill="none" stroke="#000" stroke-width="10" stroke-linejoin="round"/>
+</svg>
+
